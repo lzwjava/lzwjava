@@ -6,38 +6,9 @@
 
 ## Projects
 
-I've been shipping software since 2013 — a couple hundred repos, most of them living in `~/projects`. The timeline splits cleanly in two: **before AI** (mobile apps, SDK demos, live-streaming platforms, developer tools) and **after AI** (LLMs from scratch, inference/serving systems, agents, and a one-person research lab).
+I've been shipping software since 2013 — a couple hundred repos, most of them living in `~/projects`. The timeline splits cleanly in two: **after AI** (LLMs from scratch, inference/serving systems, agents, and a one-person research lab) and everything **before AI** (mobile apps, SDK demos, live-streaming platforms, developer tools).
 
 🔒 marks repos that are **private** now — the link won't open, but the work is still described here. (e.g. `code-review-server`, `code-review-web`, `live-*`.)
-
-### 🕰️ Before AI (2013 – 2022)
-
-Hand-written UIKit, PHP, Vue, Clojure, and a lot of production lessons.
-
-- 🌸 **[flower-recognition](https://github.com/lzwjava/flower-recognition)** *(2014)* - Android app that identifies flowers from captured and annotated photos
-- 🎓 **[EmptyClass](https://github.com/lzwjava/EmptyClass)** *(2014)* - Empty-classroom finder for Beijing Forestry University
-- 💬 **[leanchat-android](https://github.com/lzwjava/leanchat-android)** *(2014 · 91★)* - Android demo app showcasing LeanCloud real-time messaging
-- 📖 **[paul-graham-essays-cn](https://github.com/lzwjava/paul-graham-essays-cn)** *(2014 · 14★)* - Chinese translation of Paul Graham's essays
-- 🧵 **[url-shortener](https://github.com/lzwjava/url-shortener)** · **[clj-slack](https://github.com/lzwjava/clj-slack)** · **[two-web](https://github.com/lzwjava/two-web)** *(2014)* - Clojure experiments: Korma-backed URL shortener, Slack notifier, web app
-- 🖼️ **[LZAlbum](https://github.com/lzwjava/LZAlbum)** *(2015 · 423★)* - iOS Moments-like app demonstrating LeanCloud one-to-many relationships
-- 🔗 **[Reveal-In-GitHub](https://github.com/lzwjava/Reveal-In-GitHub)** *(2015 · 256★)* - Xcode plugin for jumping straight to GitHub History, Blame, PRs, and Issues
-- 🎤 **[keynotes](https://github.com/lzwjava/keynotes)** *(2015 · 233★)* - Tech talk slides on Git internals, WebSocket, UnitTest, and live streaming
-- 💬 **[WeShare](https://github.com/lzwjava/WeShare)** *(2015 · 24★)* - Simple social sharing app built on LeanCloud
-- 🗂️ **[tab-killer](https://github.com/lzwjava/tab-killer)** *(2015)* - Chrome & Safari extension that auto-closes your oldest tabs
-- 🕸️ **[Creak](https://github.com/lzwjava/Creak)** *(2016)* - A simple and elegant HTML parser written in Swift
-- 📚 **[OpenSourceNotes](https://github.com/lzwjava/OpenSourceNotes)** *(2016 · 128★)* - Notes from reading open-source codebases
-- 🖼️ **[weimg-server](https://github.com/lzwjava/weimg-server)** · **[weimg-ios](https://github.com/lzwjava/weimg-ios)** *(2016)* - PHP backend and iOS app for an image discovery community
-- 🔍 **code-review-server** · **code-review-web** · **CodeReviewSwift** *(2015–2016 · 🔒)* - CodeReview, a professional code review and sharing platform (PHP + Vue + Swift)
-- 📺 **live-server** · **live-web** · **live-mobile-web** · **live-android** · **live-ios** · **live-wxapp** · **live-quiz** · **live-trivia-server** *(2016–2018 · 🔒)* - Fun Live: a knowledge live-broadcast platform plus a live quiz/trivia product line
-- 🧠 **brainserver** · **brain-wxapp** · **brain-hole-planet-server** · **brain-hole-planet-web** *(2018, 2024 · 🔒)* - Brain Hole Planet, an idea and brainstorming community
-- ✍️ **my-essays** · **lzwjava.com** *(2016–2021 · 🔒)* - Long-form essays and my first personal site
-- 🪧 **[lvchensign](https://github.com/lzwjava/lvchensign)** *(2020)* - Website for LvchenSign, an advertising signage company
-- 🧮 **[algorithm-solutions](https://github.com/lzwjava/algorithm-solutions)** *(2021)* - Solutions to 1000+ problems from UVa, Codeforces, LeetCode, and HackerRank
-- 📚 **[curiosity-courses](https://github.com/lzwjava/curiosity-courses)** *(2021)* - Chinese programming courses built around curiosity-driven learning
-- 🇯🇵 **[LearnJapanese](https://github.com/lzwjava/LearnJapanese)** *(2021)* - Japanese learning app
-- 📖 **[feynman-lectures-mobi](https://github.com/lzwjava/feynman-lectures-mobi)** *(2021)* - Pipeline that turns the Feynman Lectures HTML into a MOBI e-book
-- 🧵 **[user-service](https://github.com/lzwjava/user-service)** *(2022)* - REST service for users, roles, and their relationships
-- 📈 **bigtradedata** *(2022 · 🔒)* - Market data tooling — the seed of the later quant work
 
 ### 🚀 After AI (2023 – Now)
 
@@ -88,5 +59,35 @@ Everything is now about models, kernels, and agents: pretraining small LLMs from
 - 🧿 **myopia-reversal** · **myopia-reversal-ios** *(🔒)* - Flutter app for the "1.50 D below full prescription" natural myopia-reversal method
 - 🎙️ **whisper-playground** *(🔒)* - Speech transcription experiments
 - ⚙️ **config** *(🔒)* - My Mac and Linux dotfiles
+
+
+### 🕰️ Before AI (2013 – 2022)
+
+Hand-written UIKit, PHP, Vue, Clojure, and a lot of production lessons.
+
+- 🌸 **[flower-recognition](https://github.com/lzwjava/flower-recognition)** *(2014)* - Android app that identifies flowers from captured and annotated photos
+- 🎓 **[EmptyClass](https://github.com/lzwjava/EmptyClass)** *(2014)* - Empty-classroom finder for Beijing Forestry University
+- 💬 **[leanchat-android](https://github.com/lzwjava/leanchat-android)** *(2014 · 91★)* - Android demo app showcasing LeanCloud real-time messaging
+- 📖 **[paul-graham-essays-cn](https://github.com/lzwjava/paul-graham-essays-cn)** *(2014 · 14★)* - Chinese translation of Paul Graham's essays
+- 🧵 **[url-shortener](https://github.com/lzwjava/url-shortener)** · **[clj-slack](https://github.com/lzwjava/clj-slack)** · **[two-web](https://github.com/lzwjava/two-web)** *(2014)* - Clojure experiments: Korma-backed URL shortener, Slack notifier, web app
+- 🖼️ **[LZAlbum](https://github.com/lzwjava/LZAlbum)** *(2015 · 423★)* - iOS Moments-like app demonstrating LeanCloud one-to-many relationships
+- 🔗 **[Reveal-In-GitHub](https://github.com/lzwjava/Reveal-In-GitHub)** *(2015 · 256★)* - Xcode plugin for jumping straight to GitHub History, Blame, PRs, and Issues
+- 🎤 **[keynotes](https://github.com/lzwjava/keynotes)** *(2015 · 233★)* - Tech talk slides on Git internals, WebSocket, UnitTest, and live streaming
+- 💬 **[WeShare](https://github.com/lzwjava/WeShare)** *(2015 · 24★)* - Simple social sharing app built on LeanCloud
+- 🗂️ **[tab-killer](https://github.com/lzwjava/tab-killer)** *(2015)* - Chrome & Safari extension that auto-closes your oldest tabs
+- 🕸️ **[Creak](https://github.com/lzwjava/Creak)** *(2016)* - A simple and elegant HTML parser written in Swift
+- 📚 **[OpenSourceNotes](https://github.com/lzwjava/OpenSourceNotes)** *(2016 · 128★)* - Notes from reading open-source codebases
+- 🖼️ **[weimg-server](https://github.com/lzwjava/weimg-server)** · **[weimg-ios](https://github.com/lzwjava/weimg-ios)** *(2016)* - PHP backend and iOS app for an image discovery community
+- 🔍 **code-review-server** · **code-review-web** · **CodeReviewSwift** *(2015–2016 · 🔒)* - CodeReview, a professional code review and sharing platform (PHP + Vue + Swift)
+- 📺 **live-server** · **live-web** · **live-mobile-web** · **live-android** · **live-ios** · **live-wxapp** · **live-quiz** · **live-trivia-server** *(2016–2018 · 🔒)* - Fun Live: a knowledge live-broadcast platform plus a live quiz/trivia product line
+- 🧠 **brainserver** · **brain-wxapp** · **brain-hole-planet-server** · **brain-hole-planet-web** *(2018, 2024 · 🔒)* - Brain Hole Planet, an idea and brainstorming community
+- ✍️ **my-essays** · **lzwjava.com** *(2016–2021 · 🔒)* - Long-form essays and my first personal site
+- 🪧 **[lvchensign](https://github.com/lzwjava/lvchensign)** *(2020)* - Website for LvchenSign, an advertising signage company
+- 🧮 **[algorithm-solutions](https://github.com/lzwjava/algorithm-solutions)** *(2021)* - Solutions to 1000+ problems from UVa, Codeforces, LeetCode, and HackerRank
+- 📚 **[curiosity-courses](https://github.com/lzwjava/curiosity-courses)** *(2021)* - Chinese programming courses built around curiosity-driven learning
+- 🇯🇵 **[LearnJapanese](https://github.com/lzwjava/LearnJapanese)** *(2021)* - Japanese learning app
+- 📖 **[feynman-lectures-mobi](https://github.com/lzwjava/feynman-lectures-mobi)** *(2021)* - Pipeline that turns the Feynman Lectures HTML into a MOBI e-book
+- 🧵 **[user-service](https://github.com/lzwjava/user-service)** *(2022)* - REST service for users, roles, and their relationships
+- 📈 **bigtradedata** *(2022 · 🔒)* - Market data tooling — the seed of the later quant work
 
 More experiments and forks live in my [repo list](https://github.com/lzwjava?tab=repositories) — LLM serving papers, CUDA kernels, and whatever the weekend's question is.

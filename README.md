@@ -4,6 +4,29 @@
 
 > AI scientist exploring LLMs, code, and life—chasing truth, freedom, and the joy of building.
 
+## Links & Online Demos
+
+Live demos and profiles you can open and explore right now — the projects I significantly participated in:
+
+**Live online demos**
+
+- 🚀 **[freechat.truthailabs.com](https://freechat.truthailabs.com)** - Registration-free chat with Qwen 35B-A3B on a single RTX PRO 6000 (NVFP4 experts, FP8 KV cache) at 233–269 tok/s
+- 💬 **[chat.lzwjava.com](https://chat.lzwjava.com)** - Self-hosted `llama.cpp` serving Qwen2.5-7B-Instruct Q4_K_M on a single GTX 1080 (~38 tok/s), with web UI and OpenAI-compatible `/v1` API
+- ⚡ **[vllm.lzwjava.com](https://vllm.lzwjava.com)** - **micro-vllm** served on a single GTX 1080: PagedAttention, continuous batching, prefill/decode split, SSE streaming, single-file chat UI
+- 🔍 **[reviewcode.lzwjava.com](https://reviewcode.lzwjava.com)** - CodeReview, the code review platform I co-founded in 2016 (~3,000 users), PHP 8 + CodeIgniter 4 + MySQL + Vue
+- 📺 **[FunLive](https://funlive.io/#/)** - The live-streaming platform I founded at 21 and ran for 4 years — 30,000 users
+
+**Sites, profiles & writing**
+
+- 🏢 **[truthailabs.com](https://truthailabs.com)** - TruthAI company site: model training & inference, AI transformation consulting, agents, and software (~50 projects delivered)
+- ✍️ **[Blog (lzwjava.com)](https://lzwjava.com)** - 9.8K+ AI notes in English and Chinese with LLM translation, TTS audio, and PDF/EPUB output
+- 🤖 **[AI Portfolio](https://lzwjava.com/ai-portfolio-en)** · **[Software Portfolio](https://lzwjava.com/portfolio-en)** - Curated summaries of my AI/LLM work and software engineering projects
+- 🐙 **[GitHub](https://github.com/lzwjava)** - 10 maintained open-source projects: nanoGPT fork, zz, FluxReel, iclaw, ww, jekyll-ai-blog, and more
+- 🤗 **[Hugging Face](https://huggingface.co/lzwjava)** - Published datasets and models, including zz dataset tooling and sec-edgar-gpt-124m
+- 💼 **[LinkedIn](https://www.linkedin.com/in/lzwjava)** - Professional profile and notes
+- 🧮 **[Codeforces](https://codeforces.com/profile/lzwjava)** *(419 solved)* · **[UVa](https://uhunt.onlinejudge.org/id/113519)** *(568 solved)* - Competitive programming profiles
+- 📊 **[Kaggle](https://www.kaggle.com/lzwjava)** - Machine learning competitions and datasets profile
+
 ## Projects
 
 I've been shipping software since 2013 — a couple hundred repos, most of them living in `~/projects`. The timeline splits cleanly in two: **after AI** (LLMs from scratch, inference/serving systems, agents, and a one-person research lab) and everything **before AI** (mobile apps, SDK demos, live-streaming platforms, developer tools).
@@ -89,26 +112,3 @@ Hand-written UIKit, PHP, Vue, Clojure, and a lot of production lessons.
 - 📈 **bigtradedata** *(2022 · 🔒)* - Market data tooling — the seed of the later quant work
 
 More experiments and forks live in my [repo list](https://github.com/lzwjava?tab=repositories) — LLM serving papers, CUDA kernels, and whatever the weekend's question is.
-
-## Links & Online Demos
-
-Live demos and profiles you can open and explore right now — the projects I significantly participated in:
-
-**Live online demos**
-
-- 🚀 **[freechat.truthailabs.com](https://freechat.truthailabs.com)** - Registration-free chat with Qwen 35B-A3B on a single RTX PRO 6000 (NVFP4 experts, FP8 KV cache) at 233–269 tok/s
-- 💬 **[chat.lzwjava.com](https://chat.lzwjava.com)** - Self-hosted `llama.cpp` serving Qwen2.5-7B-Instruct Q4_K_M on a single GTX 1080 (~38 tok/s), with web UI and OpenAI-compatible `/v1` API
-- ⚡ **[vllm.lzwjava.com](https://vllm.lzwjava.com)** - **micro-vllm** served on a single GTX 1080: PagedAttention, continuous batching, prefill/decode split, SSE streaming, single-file chat UI
-- 🔍 **[reviewcode.lzwjava.com](https://reviewcode.lzwjava.com)** - CodeReview, the code review platform I co-founded in 2016 (~3,000 users), PHP 8 + CodeIgniter 4 + MySQL + Vue
-- 📺 **[FunLive](https://funlive.io/#/)** - The live-streaming platform I founded at 21 and ran for 4 years — 30,000 users
-
-**Sites, profiles & writing**
-
-- 🏢 **[truthailabs.com](https://truthailabs.com)** - TruthAI company site: model training & inference, AI transformation consulting, agents, and software (~50 projects delivered)
-- ✍️ **[Blog (lzwjava.com)](https://lzwjava.com)** - 9.8K+ AI notes in English and Chinese with LLM translation, TTS audio, and PDF/EPUB output
-- 🤖 **[AI Portfolio](https://lzwjava.com/ai-portfolio-en)** · **[Software Portfolio](https://lzwjava.com/portfolio-en)** - Curated summaries of my AI/LLM work and software engineering projects
-- 🐙 **[GitHub](https://github.com/lzwjava)** - 10 maintained open-source projects: nanoGPT fork, zz, FluxReel, iclaw, ww, jekyll-ai-blog, and more
-- 🤗 **[Hugging Face](https://huggingface.co/lzwjava)** - Published datasets and models, including zz dataset tooling and sec-edgar-gpt-124m
-- 💼 **[LinkedIn](https://www.linkedin.com/in/lzwjava)** - Professional profile and notes
-- 🧮 **[Codeforces](https://codeforces.com/profile/lzwjava)** *(419 solved)* · **[UVa](https://uhunt.onlinejudge.org/id/113519)** *(568 solved)* - Competitive programming profiles
-- 📊 **[Kaggle](https://www.kaggle.com/lzwjava)** - Machine learning competitions and datasets profile

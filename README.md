@@ -31,7 +31,7 @@ Live demos and profiles you can open and explore right now — the projects I si
 
 I've been shipping software since 2013 — a couple hundred repos, most of them living in `~/projects`. The timeline splits cleanly in two: **after AI** (LLMs from scratch, inference/serving systems, agents, and a one-person research lab) and everything **before AI** (mobile apps, SDK demos, live-streaming platforms, developer tools).
 
-🔒 marks repos that are **private** now — the link won't open, but the work is still described here (e.g. `code-review-server`, `code-review-web`, `live-*`). ★ is the GitHub star count, shown only where there are stars to show.
+★ is the GitHub star count, shown only where there are stars to show.
 
 ### 🚀 After AI (2023 – Now)
 
@@ -69,18 +69,12 @@ Everything is now about models, kernels, and agents: pretraining small LLMs from
 **Research, finance & writing**
 
 - 🏛️ **[truth-lab](https://github.com/lzwjava/truth-lab)** - A one-person AI research lab: pretraining small LLMs from scratch, serving open models, resurrecting second-hand GPUs
-- 📄 **[truth-consulting](https://github.com/lzwjava/truth-consulting)** *(1★)* · **truth-software** · **truth-talks** *(🔒)* - Applied-AI consulting sites, portfolio, and talk materials
+- 📄 **[truth-consulting](https://github.com/lzwjava/truth-consulting)** *(1★)* · **truth-software** - Applied-AI consulting sites, portfolio, and talk materials
 - 🏢 **[zhiwei-deepcompute](https://github.com/lzwjava/zhiwei-deepcompute)** *(1★)* - Bilingual company site for Guangzhou Zhiwei DeepCompute / Hong Kong entity
-- 📈 **24agent** *(🔒)* - US stock market research: 1,200+ names, a 7,339-stock screener, 55 ETFs, and an investment-committee memo
 - 💹 **[finance-agent](https://github.com/lzwjava/finance-agent)** - FinanceIQ, a LlamaIndex agent turning daily financial news into grounded investment ideas
-- 📉 **long-run** · **selective-trading** · **hyperliquid-trading** *(🔒)* - Reproducible quant research lab, A-share execution study, guarded Hyperliquid client
-- 🗂️ **deep-research** *(🔒)* - Self-contained research repos: one question, one README, a dated research log
 - ✍️ **[blog-server](https://github.com/lzwjava/blog-server)** · **[lzwjava_blog](https://github.com/lzwjava/lzwjava_blog)** *(1★)* - Java note server plus a Flutter uploader that turns notes into AI-formatted posts
-- ✍️ **jekyll-ai-blog** · **jekyll-ai-news** *(🔒)* - AI-powered Jekyll blog with translation, TTS, PDF generation, and 500+ posts → [lzwjava.com](https://lzwjava.com)
 - 🎥 **[video-factory](https://github.com/lzwjava/video-factory)** *(1★)* - Code-built bilingual announcement assets, no CapCut
 - 🪧 **[vibe-moments](https://github.com/lzwjava/vibe-moments)** *(1★)* - Small daily photo-and-words sites, one folder per day
-- 🧿 **myopia-reversal** · **myopia-reversal-ios** *(🔒)* - Flutter app for the "1.50 D below full prescription" natural myopia-reversal method
-- 🎙️ **whisper-playground** *(🔒)* - Speech transcription experiments
 
 ### 🕰️ Before AI (2013 – 2022)
 
@@ -99,16 +93,11 @@ Hand-written UIKit, PHP, Vue, Clojure, and a lot of production lessons.
 - 🕸️ **[Creak](https://github.com/lzwjava/Creak)** *(2016 · 2★)* - A simple and elegant HTML parser written in Swift
 - 📚 **[OpenSourceNotes](https://github.com/lzwjava/OpenSourceNotes)** *(2016 · 128★)* - Notes from reading open-source codebases
 - 🖼️ **[weimg-server](https://github.com/lzwjava/weimg-server)** · **[weimg-ios](https://github.com/lzwjava/weimg-ios)** *(2016)* - PHP backend and iOS app for an image discovery community
-- 🔍 **code-review-server** · **code-review-web** · **CodeReviewSwift** *(2015–2016 · 🔒)* - CodeReview, a professional code review and sharing platform (PHP + Vue + Swift)
-- 📺 **live-server** · **live-web** · **live-mobile-web** · **live-android** · **live-ios** · **live-wxapp** · **live-quiz** · **live-trivia-server** *(2016–2018 · 🔒)* - Fun Live: a knowledge live-broadcast platform plus a live quiz/trivia product line
-- 🧠 **brainserver** · **brain-wxapp** · **brain-hole-planet-server** · **brain-hole-planet-web** *(2018, 2024 · 🔒)* - Brain Hole Planet, an idea and brainstorming community
-- ✍️ **my-essays** · **lzwjava.com** *(2016–2021 · 🔒)* - Long-form essays and my first personal site
 - 🪧 **[lvchensign](https://github.com/lzwjava/lvchensign)** *(2020)* - Website for LvchenSign, an advertising signage company
 - 🧮 **[algorithm-solutions](https://github.com/lzwjava/algorithm-solutions)** *(2021 · 6★)* - Solutions to 1000+ problems from UVa, Codeforces, LeetCode, and HackerRank
 - 📚 **[curiosity-courses](https://github.com/lzwjava/curiosity-courses)** *(2021 · 3★)* - Chinese programming courses built around curiosity-driven learning
 - 🇯🇵 **[LearnJapanese](https://github.com/lzwjava/LearnJapanese)** *(2021 · 2★)* - Japanese learning app
 - 📖 **[feynman-lectures-mobi](https://github.com/lzwjava/feynman-lectures-mobi)** *(2021 · 2★)* - Pipeline that turns the Feynman Lectures HTML into a MOBI e-book
 - 🧵 **[user-service](https://github.com/lzwjava/user-service)** *(2022 · 1★)* - REST service for users, roles, and their relationships
-- 📈 **bigtradedata** *(2022 · 🔒)* - Market data tooling — the seed of the later quant work
 
 More experiments and forks live in my [repo list](https://github.com/lzwjava?tab=repositories) — LLM serving papers, CUDA kernels, and whatever the weekend's question is.

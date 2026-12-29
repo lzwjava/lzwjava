@@ -13,6 +13,10 @@ Live demos and profiles you can open and explore right now — the projects I si
 - 🚀 **[freechat.truthailabs.com](https://freechat.truthailabs.com)** - Registration-free chat with Qwen 35B-A3B on a single RTX PRO 6000 (NVFP4 experts, FP8 KV cache) at 233–269 tok/s
 - 💬 **[chat.lzwjava.com](https://chat.lzwjava.com)** - Self-hosted `llama.cpp` serving Qwen2.5-7B-Instruct Q4_K_M on a single GTX 1080 (~38 tok/s), with web UI and OpenAI-compatible `/v1` API
 - ⚡ **[vllm.lzwjava.com](https://vllm.lzwjava.com)** - **micro-vllm** served on a single GTX 1080: PagedAttention, continuous batching, prefill/decode split, SSE streaming, single-file chat UI
+- 🧩 **[sglang.lzwjava.com](https://sglang.lzwjava.com)** - **micro-sglang**: RadixAttention prefix caching, cache-aware scheduling, continuous batching, OpenAI-compatible `/v1` plus native `/generate` and `/stats`
+- 🎙️ **[whisper.lzwjava.com](https://whisper.lzwjava.com)** - **micro-whisper**: OpenAI Whisper (tiny, multilingual) rebuilt from scratch in readable PyTorch and served on CPU — drop in an MP3/M4A/WAV, read the transcript in English or Chinese
+- 🎬 **[flux.lzwjava.com](https://flux.lzwjava.com)** - **FluxReel**: one line of topic → 15-second vertical video (1080×1920) in ~5 minutes on a single GTX 1080 — `llama.cpp` writes the script, FLUX.1-schnell draws the scenes, ffmpeg assembles the MP4
+- 🎨 **[diffusion.lzwjava.com](https://diffusion.lzwjava.com)** - **micro-diffusion**: text-to-image diffusion rebuilt from scratch in ~1,500 lines of plain PyTorch — no `diffusers`, no CLIP, no pretrained checkpoint; type a word and watch DDIM denoise noise into a 32×32 picture, streamed live
 - 🔍 **[reviewcode.lzwjava.com](https://reviewcode.lzwjava.com)** - CodeReview, the code review platform I co-founded in 2016 (~3,000 users), PHP 8 + CodeIgniter 4 + MySQL + Vue
 - 📺 **[FunLive](https://funlive.io/#/)** - The live-streaming platform I founded at 21 and ran for 4 years — 30,000 users
 
@@ -48,6 +52,9 @@ Everything is now about models, kernels, and agents: pretraining small LLMs from
 - ⚡ **[minispeed](https://github.com/lzwjava/minispeed)** *(1★)* - Mini DeepSpeed: a readable GPU distributed-training framework
 - 🎛️ **[muda](https://github.com/lzwjava/muda)** - Self-contained CUDA-compatible runtime that runs kernels on a second-hand Tesla M40
 - 🚀 **[micro-vllm](https://github.com/lzwjava/micro-vllm)** *(1★)* - From-scratch re-implementation of vLLM's core ideas in one sitting of reading
+- 🧩 **[micro-sglang](https://github.com/lzwjava/micro-sglang)** - SGLang's core rebuilt from scratch: RadixAttention prefix cache and cache-aware scheduling
+- 🎙️ **[micro-whisper](https://github.com/lzwjava/micro-whisper)** - OpenAI Whisper (tiny, multilingual) rebuilt from scratch in readable PyTorch, served on CPU
+- 🎨 **[micro-diffusion](https://github.com/lzwjava/micro-diffusion)** - Text-to-image diffusion from scratch: cosine β schedule, ε-prediction UNet, CFG, DDIM in 32 steps, OpenAI-compatible images API
 - 🧠 **[mini-llama.cpp](https://github.com/lzwjava/mini-llama.cpp)** - Write-your-own minimal llama.cpp for CPU inference
 - 🖥️ **[aic8000](https://github.com/lzwjava/aic8000)** *(3★)* - AIC8800 Wi-Fi Linux driver, ported to kernel 7.0
 - 🎬 **[flux-reel](https://github.com/lzwjava/flux-reel)** *(2★)* - AMD hackathon studio: one topic → a 15-second vertical short video on a Radeon GPU (ROCm)
